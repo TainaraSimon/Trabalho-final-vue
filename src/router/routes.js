@@ -1,16 +1,25 @@
 const routes = [
   {
     path: '/',
-    component: () => import('layouts/MainLayout.vue'),
-    children: [{ path: '', component: () => import('pages/IndexPage.vue') }],
+    component: () => import('layouts/LoginLayout.vue'),
+    children: [
+      { path: '', component: () => import('pages/LoginPage.vue') }
+    ]
   },
 
-  // Always leave this as last one,
-  // but you can also remove it
   {
-    path: '/:catchAll(.*)*',
-    component: () => import('pages/ErrorNotFound.vue'),
-  },
+    path: '/',
+    component: () => import('layouts/MainLayout.vue'),
+    children: [
+      { path: '/dashboard', component: () => import('pages/DashboardPage.vue') },
+      { path: '/receitas', component: () => import('pages/ReceitaPage.vue') },
+      { path: '/ingredientes', component: () => import('pages/IngredientePage.vue') },
+      { path: '/fornecedores', component: () => import('pages/FornecedorPage.vue') },
+      { path: 'categorias', component: () => import('pages/CategoriaPage.vue') },
+      { path: 'usuarios', component: () => import('pages/UsuarioPage.vue') }
+    ]
+  }
 ]
 
 export default routes
+

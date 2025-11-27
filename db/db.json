@@ -1,0 +1,527 @@
+{
+  "categorias": [
+    {
+      "NOME_CATEGORIA": "Sobremesas",
+      "DESCRICAO_CATEGORIA": "Doces para finalizar a refeição.",
+      "id": "1"
+    },
+    {
+      "NOME_CATEGORIA": "Pratos Principais",
+      "DESCRICAO_CATEGORIA": "O destaque do almoço ou jantar.",
+      "id": "2"
+    },
+    {
+      "NOME_CATEGORIA": "Entradas",
+      "DESCRICAO_CATEGORIA": "Aperitivos para abrir o apetite.",
+      "id": "3"
+    },
+    {
+      "NOME_CATEGORIA": "Saladas",
+      "DESCRICAO_CATEGORIA": "Opções leves com vegetais frescos.",
+      "id": "4"
+    },
+    {
+      "NOME_CATEGORIA": "Bebidas",
+      "DESCRICAO_CATEGORIA": "Refrescos para acompanhar.",
+      "id": "5"
+    }
+  ],
+  "receitas": [
+    {
+      "id": "1",
+      "NOME_RECEITA": "Bolo de Chocolate",
+      "MODO_PREPARO": "Preaqueça o forno a 180°C. Misture os ingredientes secos. Adicione os ovos e o leite. Bata bem até obter uma massa homogênea. Despeje na forma untada e leve ao forno por 40 minutos.",
+      "TEMPO_PREPARO": "60",
+      "PORCOES": 8,
+      "ID_CATEGORIA": 1
+    },
+    {
+      "id": "2",
+      "NOME_RECEITA": "Frango Grelhado com Ervas",
+      "MODO_PREPARO": "Tempere o frango com sal, pimenta e limão. Deixe marinar por 30 minutos. Grelhe em fogo médio por 15 minutos de cada lado até dourar. Adicione ervas frescas ao final.",
+      "TEMPO_PREPARO": "45",
+      "PORCOES": 4,
+      "ID_CATEGORIA": 2
+    },
+    {
+      "id": "3",
+      "NOME_RECEITA": "Salada Caesar",
+      "MODO_PREPARO": "Lave e corte a alface. Prepare o molho com maionese, queijo parmesão e limão. Adicione croutons e misture tudo delicadamente.",
+      "TEMPO_PREPARO": "20",
+      "PORCOES": 2,
+      "ID_CATEGORIA": 4
+    },
+    {
+      "id": "4",
+      "NOME_RECEITA": "Bruschetta Italiana",
+      "MODO_PREPARO": "Corte o pão em fatias. Torre levemente. Misture tomate picado, manjericão, alho e azeite. Coloque sobre as fatias de pão.",
+      "TEMPO_PREPARO": "15",
+      "PORCOES": 6,
+      "ID_CATEGORIA": 3
+    },
+    {
+      "id": "5",
+      "NOME_RECEITA": "Suco Verde Detox",
+      "MODO_PREPARO": "Bata no liquidificador couve, limão, maçã e água. Coe se preferir. Sirva gelado.",
+      "TEMPO_PREPARO": "10",
+      "PORCOES": 2,
+      "ID_CATEGORIA": 5
+    },
+    {
+      "id": "6",
+      "NOME_RECEITA": "Risoto de Cogumelos",
+      "MODO_PREPARO": "Refogue a cebola no azeite. Adicione o arroz e doure levemente. Acrescente o caldo aos poucos, mexendo sempre. Adicione os cogumelos e finalize com parmesão.",
+      "TEMPO_PREPARO": "35",
+      "PORCOES": 4,
+      "ID_CATEGORIA": 2
+    },
+    {
+      "id": "7",
+      "NOME_RECEITA": "Mousse de Maracujá",
+      "MODO_PREPARO": "Bata o suco de maracujá com leite condensado e creme de leite. Dissolva a gelatina e misture. Leve à geladeira por 4 horas.",
+      "TEMPO_PREPARO": "15",
+      "PORCOES": 6,
+      "ID_CATEGORIA": 1
+    }
+  ],
+  "ingredientes": [
+    {
+      "NOME_INGREDIENTE": "Farinha de Trigo",
+      "DATA_CADASTRO": "2024-01-15",
+      "UNIDADE_MEDIDA": "kg",
+      "id": "1"
+    },
+    {
+      "id": "2",
+      "NOME_INGREDIENTE": "Açúcar",
+      "DATA_CADASTRO": "2024-01-15",
+      "UNIDADE_MEDIDA": "kg"
+    },
+    {
+      "id": "3",
+      "NOME_INGREDIENTE": "Chocolate em Pó",
+      "DATA_CADASTRO": "2024-01-15",
+      "UNIDADE_MEDIDA": "kg"
+    },
+    {
+      "id": "4",
+      "NOME_INGREDIENTE": "Ovos",
+      "DATA_CADASTRO": "2024-01-15",
+      "UNIDADE_MEDIDA": "unidade"
+    },
+    {
+      "id": "5",
+      "NOME_INGREDIENTE": "Leite",
+      "DATA_CADASTRO": "2024-01-15",
+      "UNIDADE_MEDIDA": "litro"
+    },
+    {
+      "id": "6",
+      "NOME_INGREDIENTE": "Peito de Frango",
+      "DATA_CADASTRO": "2024-01-16",
+      "UNIDADE_MEDIDA": "kg"
+    },
+    {
+      "id": "7",
+      "NOME_INGREDIENTE": "Limão",
+      "DATA_CADASTRO": "2024-01-16",
+      "UNIDADE_MEDIDA": "unidade"
+    },
+    {
+      "id": "8",
+      "NOME_INGREDIENTE": "Alface Romana",
+      "DATA_CADASTRO": "2024-01-17",
+      "UNIDADE_MEDIDA": "maço"
+    },
+    {
+      "id": "9",
+      "NOME_INGREDIENTE": "Queijo Parmesão",
+      "DATA_CADASTRO": "2024-01-17",
+      "UNIDADE_MEDIDA": "kg"
+    },
+    {
+      "id": "10",
+      "NOME_INGREDIENTE": "Tomate",
+      "DATA_CADASTRO": "2024-01-18",
+      "UNIDADE_MEDIDA": "kg"
+    },
+    {
+      "id": "11",
+      "NOME_INGREDIENTE": "Manjericão",
+      "DATA_CADASTRO": "2024-01-18",
+      "UNIDADE_MEDIDA": "maço"
+    },
+    {
+      "id": "12",
+      "NOME_INGREDIENTE": "Pão Italiano",
+      "DATA_CADASTRO": "2024-01-18",
+      "UNIDADE_MEDIDA": "unidade"
+    },
+    {
+      "id": "13",
+      "NOME_INGREDIENTE": "Couve",
+      "DATA_CADASTRO": "2024-01-19",
+      "UNIDADE_MEDIDA": "maço"
+    },
+    {
+      "id": "14",
+      "NOME_INGREDIENTE": "Maçã",
+      "DATA_CADASTRO": "2024-01-19",
+      "UNIDADE_MEDIDA": "unidade"
+    },
+    {
+      "id": "15",
+      "NOME_INGREDIENTE": "Azeite de Oliva",
+      "DATA_CADASTRO": "2024-01-20",
+      "UNIDADE_MEDIDA": "litro"
+    },
+    {
+      "id": "16",
+      "NOME_INGREDIENTE": "Sal",
+      "DATA_CADASTRO": "2024-01-20",
+      "UNIDADE_MEDIDA": "kg"
+    },
+    {
+      "id": "17",
+      "NOME_INGREDIENTE": "Pimenta do Reino",
+      "DATA_CADASTRO": "2024-01-20",
+      "UNIDADE_MEDIDA": "kg"
+    },
+    {
+      "id": "18",
+      "NOME_INGREDIENTE": "Alho",
+      "DATA_CADASTRO": "2024-01-21",
+      "UNIDADE_MEDIDA": "kg"
+    },
+    {
+      "id": "19",
+      "NOME_INGREDIENTE": "Cebola",
+      "DATA_CADASTRO": "2024-01-21",
+      "UNIDADE_MEDIDA": "kg"
+    },
+    {
+      "id": "20",
+      "NOME_INGREDIENTE": "Arroz Arbóreo",
+      "DATA_CADASTRO": "2024-01-22",
+      "UNIDADE_MEDIDA": "kg"
+    },
+    {
+      "id": "21",
+      "NOME_INGREDIENTE": "Cogumelos",
+      "DATA_CADASTRO": "2024-01-22",
+      "UNIDADE_MEDIDA": "kg"
+    },
+    {
+      "id": "22",
+      "NOME_INGREDIENTE": "Caldo de Legumes",
+      "DATA_CADASTRO": "2024-01-22",
+      "UNIDADE_MEDIDA": "litro"
+    },
+    {
+      "id": "23",
+      "NOME_INGREDIENTE": "Maracujá",
+      "DATA_CADASTRO": "2024-01-23",
+      "UNIDADE_MEDIDA": "unidade"
+    },
+    {
+      "id": "24",
+      "NOME_INGREDIENTE": "Leite Condensado",
+      "DATA_CADASTRO": "2024-01-23",
+      "UNIDADE_MEDIDA": "lata"
+    },
+    {
+      "id": "25",
+      "NOME_INGREDIENTE": "Creme de Leite",
+      "DATA_CADASTRO": "2024-01-23",
+      "UNIDADE_MEDIDA": "lata"
+    }
+  ],
+  "fornecedores": [
+    {
+      "NOME_FORNECEDOR": "Distribuidora Alimentos SC",
+      "CNPJ": "12.345.678/0001-90",
+      "EMAIL_FORNECEDOR": "contato@alimentossc.com.br",
+      "CONTATO_FORNECEDOR": "(49) 3322-1100",
+      "ENDERECO": "Rua das Flores, 123, Maravilha-SC",
+      "id": "1"
+    },
+    {
+      "id": "2",
+      "NOME_FORNECEDOR": "Hortifruti Oeste",
+      "CNPJ": "98.765.432/0001-11",
+      "EMAIL_FORNECEDOR": "vendas@hortifrutioeste.com.br",
+      "CONTATO_FORNECEDOR": "(49) 3344-5566",
+      "ENDERECO": "Av. Brasil, 456, São Miguel do Oeste-SC"
+    },
+    {
+      "id": "3",
+      "NOME_FORNECEDOR": "Laticínios Vale Verde",
+      "CNPJ": "11.222.333/0001-44",
+      "EMAIL_FORNECEDOR": "pedidos@valeverde.com.br",
+      "CONTATO_FORNECEDOR": "(49) 3355-7788",
+      "ENDERECO": "Rodovia SC-480, km 5, Maravilha-SC"
+    },
+    {
+      "id": "4",
+      "NOME_FORNECEDOR": "Açougue Bom Corte",
+      "CNPJ": "44.555.666/0001-77",
+      "EMAIL_FORNECEDOR": "contato@bomcorte.com.br",
+      "CONTATO_FORNECEDOR": "(49) 3366-9900",
+      "ENDERECO": "Rua Central, 789, Maravilha-SC"
+    },
+    {
+      "id": "5",
+      "NOME_FORNECEDOR": "Panificadora Pão Quente",
+      "CNPJ": "77.888.999/0001-22",
+      "EMAIL_FORNECEDOR": "vendas@paoquente.com.br",
+      "CONTATO_FORNECEDOR": "(49) 3377-2233",
+      "ENDERECO": "Rua Comercial, 321, Maravilha-SC"
+    }
+  ],
+  "ingrediente_fornecedor": [
+    {
+      "id": "1",
+      "ID_INGREDIENTE": 1,
+      "ID_FORNECEDOR": 1,
+      "VALOR_UNITARIO": 4.5
+    },
+    {
+      "id": "2",
+      "ID_INGREDIENTE": 2,
+      "ID_FORNECEDOR": 1,
+      "VALOR_UNITARIO": 3.8
+    },
+    {
+      "id": "3",
+      "ID_INGREDIENTE": 3,
+      "ID_FORNECEDOR": 1,
+      "VALOR_UNITARIO": 12.9
+    },
+    {
+      "id": "4",
+      "ID_INGREDIENTE": 4,
+      "ID_FORNECEDOR": 2,
+      "VALOR_UNITARIO": 0.8
+    },
+    {
+      "id": "5",
+      "ID_INGREDIENTE": 5,
+      "ID_FORNECEDOR": 3,
+      "VALOR_UNITARIO": 5.2
+    },
+    {
+      "id": "6",
+      "ID_INGREDIENTE": 6,
+      "ID_FORNECEDOR": 4,
+      "VALOR_UNITARIO": 18.9
+    },
+    {
+      "id": "7",
+      "ID_INGREDIENTE": 7,
+      "ID_FORNECEDOR": 2,
+      "VALOR_UNITARIO": 0.5
+    },
+    {
+      "id": "8",
+      "ID_INGREDIENTE": 8,
+      "ID_FORNECEDOR": 2,
+      "VALOR_UNITARIO": 3.5
+    },
+    {
+      "id": "9",
+      "ID_INGREDIENTE": 9,
+      "ID_FORNECEDOR": 3,
+      "VALOR_UNITARIO": 45
+    },
+    {
+      "id": "10",
+      "ID_INGREDIENTE": 10,
+      "ID_FORNECEDOR": 2,
+      "VALOR_UNITARIO": 6.8
+    }
+  ],
+  "receitas_ingredientes": [
+    {
+      "id": "1",
+      "ID_RECEITA": 1,
+      "ID_INGREDIENTE": 1,
+      "QUANTIDADE_INGREDIENTE": 0.5
+    },
+    {
+      "id": "2",
+      "ID_RECEITA": 1,
+      "ID_INGREDIENTE": 2,
+      "QUANTIDADE_INGREDIENTE": 0.3
+    },
+    {
+      "id": "3",
+      "ID_RECEITA": 1,
+      "ID_INGREDIENTE": 3,
+      "QUANTIDADE_INGREDIENTE": 0.2
+    },
+    {
+      "id": "4",
+      "ID_RECEITA": 1,
+      "ID_INGREDIENTE": 4,
+      "QUANTIDADE_INGREDIENTE": 4
+    },
+    {
+      "id": "5",
+      "ID_RECEITA": 1,
+      "ID_INGREDIENTE": 5,
+      "QUANTIDADE_INGREDIENTE": 0.25
+    },
+    {
+      "id": "6",
+      "ID_RECEITA": 2,
+      "ID_INGREDIENTE": 6,
+      "QUANTIDADE_INGREDIENTE": 1
+    },
+    {
+      "id": "7",
+      "ID_RECEITA": 2,
+      "ID_INGREDIENTE": 7,
+      "QUANTIDADE_INGREDIENTE": 2
+    },
+    {
+      "id": "8",
+      "ID_RECEITA": 2,
+      "ID_INGREDIENTE": 16,
+      "QUANTIDADE_INGREDIENTE": 0.01
+    },
+    {
+      "id": "9",
+      "ID_RECEITA": 2,
+      "ID_INGREDIENTE": 17,
+      "QUANTIDADE_INGREDIENTE": 0.005
+    },
+    {
+      "id": "10",
+      "ID_RECEITA": 3,
+      "ID_INGREDIENTE": 8,
+      "QUANTIDADE_INGREDIENTE": 1
+    },
+    {
+      "id": "11",
+      "ID_RECEITA": 3,
+      "ID_INGREDIENTE": 9,
+      "QUANTIDADE_INGREDIENTE": 0.1
+    },
+    {
+      "id": "12",
+      "ID_RECEITA": 4,
+      "ID_INGREDIENTE": 12,
+      "QUANTIDADE_INGREDIENTE": 1
+    },
+    {
+      "id": "13",
+      "ID_RECEITA": 4,
+      "ID_INGREDIENTE": 10,
+      "QUANTIDADE_INGREDIENTE": 0.3
+    },
+    {
+      "id": "14",
+      "ID_RECEITA": 4,
+      "ID_INGREDIENTE": 11,
+      "QUANTIDADE_INGREDIENTE": 0.5
+    },
+    {
+      "id": "15",
+      "ID_RECEITA": 4,
+      "ID_INGREDIENTE": 15,
+      "QUANTIDADE_INGREDIENTE": 0.05
+    },
+    {
+      "id": "16",
+      "ID_RECEITA": 4,
+      "ID_INGREDIENTE": 18,
+      "QUANTIDADE_INGREDIENTE": 0.02
+    },
+    {
+      "id": "17",
+      "ID_RECEITA": 5,
+      "ID_INGREDIENTE": 13,
+      "QUANTIDADE_INGREDIENTE": 0.5
+    },
+    {
+      "id": "18",
+      "ID_RECEITA": 5,
+      "ID_INGREDIENTE": 7,
+      "QUANTIDADE_INGREDIENTE": 1
+    },
+    {
+      "id": "19",
+      "ID_RECEITA": 5,
+      "ID_INGREDIENTE": 14,
+      "QUANTIDADE_INGREDIENTE": 1
+    },
+    {
+      "id": "20",
+      "ID_RECEITA": 6,
+      "ID_INGREDIENTE": 20,
+      "QUANTIDADE_INGREDIENTE": 0.3
+    },
+    {
+      "id": "21",
+      "ID_RECEITA": 6,
+      "ID_INGREDIENTE": 21,
+      "QUANTIDADE_INGREDIENTE": 0.2
+    },
+    {
+      "id": "22",
+      "ID_RECEITA": 6,
+      "ID_INGREDIENTE": 19,
+      "QUANTIDADE_INGREDIENTE": 0.1
+    },
+    {
+      "id": "23",
+      "ID_RECEITA": 6,
+      "ID_INGREDIENTE": 22,
+      "QUANTIDADE_INGREDIENTE": 1
+    },
+    {
+      "id": "24",
+      "ID_RECEITA": 6,
+      "ID_INGREDIENTE": 9,
+      "QUANTIDADE_INGREDIENTE": 0.1
+    },
+    {
+      "id": "25",
+      "ID_RECEITA": 7,
+      "ID_INGREDIENTE": 23,
+      "QUANTIDADE_INGREDIENTE": 4
+    },
+    {
+      "id": "26",
+      "ID_RECEITA": 7,
+      "ID_INGREDIENTE": 24,
+      "QUANTIDADE_INGREDIENTE": 1
+    },
+    {
+      "id": "27",
+      "ID_RECEITA": 7,
+      "ID_INGREDIENTE": 25,
+      "QUANTIDADE_INGREDIENTE": 1
+    }
+  ],
+  "usuarios": [
+    {
+      "id": "1",
+      "NOME_USUARIO": "Admin Chef",
+      "EMAIL": "admin@cheflink.com",
+      "FUNCAO": "Administrador"
+    },
+    {
+      "NOME_USUARIO": "Maria Gerente",
+      "EMAIL": "maria@cheflink.com",
+      "FUNCAO": "Gerente",
+      "id": "2"
+    },
+    {
+      "id": "e052",
+      "NOME_USUARIO": "Tainara",
+      "EMAIL": "tai@gmail.com",
+      "FUNCAO": "Administrador"
+    }
+  ]
+}
